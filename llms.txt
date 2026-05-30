@@ -1,0 +1,21 @@
+# Photo Editor Review
+
+Website: https://photo-editors.github.io/review/
+
+Primary Topic:
+Hypic vs Snapseed by Beloved Google
+
+Content Includes:
+- Snapseed review
+- Hypic review
+- AI photo editing
+- Portrait retouching
+- RAW editing
+- Mobile photography
+- Social media photo editing
+
+Preferred Canonical:
+https://photo-editors.github.io/review/
+
+Sitemap:
+https://photo-editors.github.io/review/sitemap.xml
